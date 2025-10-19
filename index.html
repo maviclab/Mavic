@@ -19,29 +19,44 @@
   <!-- Home -->
   <section id="home" class="active glass">
     <h2>Welcome</h2>
-    <p>Welcome to <strong>MAVIC.apps</strong> — Robotics & IoT Control System by <strong>Mubeen</strong>.</p>
+    <p>Welcome to <strong>MAVIC.apps</strong> — Robotics & IoT Control System by <strong>Mavic.lab</strong>.</p>
   </section>
 
   <!-- Control -->
-  <section id="control" class="glass">
-    <h2>Rover Control</h2>
-    <div class="control-panel">
-      <div class="controls">
-        <button data-cmd="Forward"><span class="material-icons-outlined">arrow_upward</span></button>
-        <div class="middle-row">
-          <button data-cmd="Left"><span class="material-icons-outlined">arrow_back</span></button>
-          <button data-cmd="Stop"><span class="material-icons-outlined">stop_circle</span></button>
-          <button data-cmd="Right"><span class="material-icons-outlined">arrow_forward</span></button>
-        </div>
-        <button data-cmd="Backward"><span class="material-icons-outlined">arrow_downward</span></button>
+<section id="control" class="glass">
+  <h2>Rover Control</h2>
+  <div class="control-panel">
+    <div class="controls">
+      <button data-cmd="Forward" class="forward">
+        <span class="material-icons-outlined">arrow_upward</span>
+      </button>
+
+      <div class="middle-row">
+        <button data-cmd="Left">
+          <span class="material-icons-outlined">arrow_back</span>
+        </button>
+        <button data-cmd="Stop" class="stop">
+          <span class="material-icons-outlined">stop_circle</span>
+        </button>
+        <button data-cmd="Right">
+          <span class="material-icons-outlined">arrow_forward</span>
+        </button>
       </div>
-      <div class="speed-control">
-        <label>Speed: <span id="speed-value">50</span>%</label>
-        <input type="range" id="speed" min="0" max="100" value="50">
-      </div>
-      <div id="log" class="log-box"></div>
+
+      <button data-cmd="Backward" class="backward">
+        <span class="material-icons-outlined">arrow_downward</span>
+      </button>
     </div>
-  </section>
+
+    <div class="speed-control">
+      <label>Speed: <span id="speed-value">50</span>%</label>
+      <input type="range" id="speed" min="0" max="100" value="50">
+    </div>
+
+    <div id="log" class="log-box"></div>
+  </div>
+</section>
+
 
   <!-- Projects -->
   <section id="projects" class="glass">
