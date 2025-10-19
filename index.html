@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAVIC.apps</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <span class="material-icons-outlined logo">precision_manufacturing</span>
+  <h1>MAVIC.apps</h1>
+</header>
+
+<main id="content">
+  <!-- Home -->
+  <section id="home" class="active glass">
+    <h2>Welcome</h2>
+    <p>Welcome to <strong>MAVIC.apps</strong> — Robotics & IoT Control System by <strong>Mubeen</strong>.</p>
+  </section>
+
+  <!-- Control -->
+  <section id="control" class="glass">
+    <h2>Rover Control</h2>
+    <div class="control-panel">
+      <div class="controls">
+        <button data-cmd="Forward"><span class="material-icons-outlined">arrow_upward</span></button>
+        <div class="middle-row">
+          <button data-cmd="Left"><span class="material-icons-outlined">arrow_back</span></button>
+          <button data-cmd="Stop"><span class="material-icons-outlined">stop_circle</span></button>
+          <button data-cmd="Right"><span class="material-icons-outlined">arrow_forward</span></button>
+        </div>
+        <button data-cmd="Backward"><span class="material-icons-outlined">arrow_downward</span></button>
+      </div>
+      <div class="speed-control">
+        <label>Speed: <span id="speed-value">50</span>%</label>
+        <input type="range" id="speed" min="0" max="100" value="50">
+      </div>
+      <div id="log" class="log-box"></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="glass">
+    <h2>Projects</h2>
+    <div class="project-panel">
+      <input type="text" id="project-input" placeholder="Enter project name">
+      <button id="add-project"><span class="material-icons-outlined">add_circle</span> Add</button>
+      <ul id="project-list"></ul>
+    </div>
+  </section>
+
+  <!-- Ideas -->
+  <section id="ideas" class="glass">
+    <h2>Ideas</h2>
+    <div class="idea-panel">
+      <textarea id="idea-input" placeholder="Write your idea..."></textarea>
+      <button id="save-idea"><span class="material-icons-outlined">save</span> Save</button>
+      <ul id="idea-list"></ul>
+    </div>
+  </section>
+
+  <!-- AI Assistant -->
+  <section id="ai" class="glass">
+    <h2>MAVIC AI Assistant</h2>
+    <div id="ai-output" class="ai-box"></div>
+    <div class="ai-input-bar">
+      <input type="text" id="ai-input" placeholder="Ask MAVIC.ai anything...">
+      <button id="ask-ai"><span class="material-icons-outlined">send</span></button>
+    </div>
+  </section>
+</main>
+
+<nav class="bottom-nav">
+  <button class="nav-btn active" onclick="showSection('home', this)"><span class="material-icons-outlined">home</span><p>Home</p></button>
+  <button class="nav-btn" onclick="showSection('control', this)"><span class="material-icons-outlined">gamepad</span><p>Control</p></button>
+  <button class="nav-btn" onclick="showSection('projects', this)"><span class="material-icons-outlined">folder</span><p>Projects</p></button>
+  <button class="nav-btn" onclick="showSection('ideas', this)"><span class="material-icons-outlined">lightbulb</span><p>Ideas</p></button>
+  <button class="nav-btn" onclick="showSection('ai', this)"><span class="material-icons-outlined">smart_toy</span><p>AI</p></button>
+</nav>
+
+<footer>
+  <p><strong>MAVIC.apps</strong> — Designed by <strong>Mubeen</strong></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
